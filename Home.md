@@ -1,7 +1,7 @@
 Here are some screenshots of Booger. If I start developing again, I'll add some real documentation.
 
 
-[Signin](http://s2.postimg.org/yh9p0foeh/Fire_Shot_Capture_67_Booger_Admin_Login_http.png
+[Signin](http://s2.postimg.org/yh9p0foeh/Fire_Shot_Capture_67_Booger_Admin_Login_http.png)
 [Package Installer](http://s2.postimg.org/hw22krxah/Fire_Shot_Capture_68_Booger_Admin_Login_http.png)
 [Boilerplate Package Creator](http://s2.postimg.org/eb671jsqx/Fire_Shot_Capture_69_Booger_Admin_Login_http.png)
 [Support](http://s2.postimg.org/vtk8q2vd5/Fire_Shot_Capture_70_Booger_Install_http_bo.png)
